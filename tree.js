@@ -330,7 +330,7 @@ function createTree() {
         canvas.width * 0.76;
 
     const treeY =
-        canvas.height - 20;
+        canvas.height - 55;
 
 
     // Main trunk
@@ -340,9 +340,9 @@ function createTree() {
             treeX,
             treeY,
             Math.min(
-    canvas.height * 0.30,
-    210
-),
+                210,
+                canvas.height * 0.30
+            ),
             -Math.PI / 2,
             18,
             7
